@@ -1,0 +1,16 @@
+{
+	"name": "venki-adf-project",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "polandcentral",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "13de44a5-c8f5-49ea-a1ec-a0bfef7a6831",
+		"tenantId": "51eb20b1-52ad-4363-84bd-93337bf8f9b4"
+	}
+}
